@@ -20,6 +20,7 @@ The app is modular, with the primary components structured as separate classes f
 
 **User Stories**
 <p>
+
 * As a user, I want to start the quiz from the home screen by clicking a button.
 * As a user, I want to answer a series of questions by selecting from multiple choices, so I can complete the quiz.
 * As a user, I want to see my results at the end of the quiz, including which questions I got right and wrong, so I can assess my performance.
