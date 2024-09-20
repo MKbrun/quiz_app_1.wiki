@@ -30,6 +30,6 @@ The app is modular, with the primary components structured as separate classes f
 
 ### Work Process
 <p>
-Under this project Mats and Henrik worked on their separate project while following the Udemy course. After this we then worked on the same project to add the additional features and styling to the project. During this we discusses what kind of features we felt the were missing from the app, and we came up to having a better navigation in the app was a good choice. We added a way to go back to previous questions when already started the quiz, aswell as an button to exit the quiz once started instead of being forced to finish. 
+Under this project Henrik and Mats worked on their separate project while following the Udemy course. After this we then worked on the same project to add the additional features and styling to the project. During this we discusses what kind of features we felt the were missing from the app, and we came up to having a better navigation in the app was a good choice. We added a way to go back to previous questions when already started the quiz, aswell as an button to exit the quiz once started instead of being forced to finish. 
 Difficult parts of the assignment includes state management, UI customization to design a responsive and user-friendly interface, and creating reusable components like AnswerButton and SummaryItem to ensure data flow seamlessly through widget hierarchies.
 <p>
